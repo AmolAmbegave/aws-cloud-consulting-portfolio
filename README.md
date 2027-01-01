@@ -38,4 +38,4 @@ I am an independent AWS Cloud Consultant focused on helping businesses build, ma
 
 Available for AWS consulting projects and collaborations in India and internationally.
 
-**Email:** [Your professional email]
+**Email:** amolambegave40@gmail.com
